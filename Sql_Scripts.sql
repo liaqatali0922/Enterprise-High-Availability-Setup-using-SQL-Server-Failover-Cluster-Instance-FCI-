@@ -1,0 +1,3 @@
+SELECT * FROM sys.dm_os_Cluster_Nodes
+
+SELECT ServerProperty('COMPUTERNAMEPHYSICALNetBIOS'),@@SERVERNAME
